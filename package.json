@@ -1,6 +1,6 @@
 {
   "name": "homebridge-mi-aqara-ng",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Homebridge Mi Home/Aqara plugin",
   "license": "GPL",
   "keywords": [
@@ -12,10 +12,10 @@
     "url": "https://github.com/nikoladuke/homebridge-mi-aqara"
   },
   "bugs": {
-    "url": "https://github.com/vsternbach/homebridge-mi-aqara/issues"
+    "url": "https://github.com/nikoladuke/homebridge-mi-aqara/issues"
   },
   "engines": {
-    "node": "^22.12.0 || ^24.0.0 || ^26.0.0",
+    "node": "^22.12.0 || ^24.0.0",
     "homebridge": "^1.6.0 || ^2.0.0"
   },
   "dependencies": {
